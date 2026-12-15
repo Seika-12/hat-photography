@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const page = window.location.pathname.split('/').pop() || 'index.html';
-  const isJP = page.endsWith('-jp.html');
+  const isJP = document.documentElement.lang === 'ja' || page.endsWith('-jp.html');
   const galleryNames = {
     'animal_photography': 'animal',
     'people_events': 'people',
