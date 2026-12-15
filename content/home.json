@@ -1,7 +1,6 @@
 {
   "title": "Stories Through My Lens",
   "description": "Capturing genuine moments, natural beauty, and unforgettable stories through photography.",
-  "hero_image": "/img/0d4a1693.jpg",
   "about_text": "I'm a photographer working across Australia and Oceania, capturing people, events, travel, wildlife, sport and landscapes. I also collaborate with Japanese television and editorial teams, providing local research, coordination and Japanese-English liaison. My photography credits include ELLE, GQ, Hulu, TVs and athletics editorial publications. Available for photography assignments across Australia and Oceania. Have a project in mind? Feel free to get in touch.",
   "about_second_text": "Whether you're looking for professional photography or stunning drone shots, I'm here to bring your vision to life.",
   "contact_title": "Let's Capture Your Story",
@@ -12,12 +11,13 @@
   "service_2_description": "Capturing special moments and unforgettable memories.",
   "service_3_title": "Drone & Landscape",
   "service_3_description": "Stunning aerial views and natural landscapes.",
-  "about_image": "/img/S__20553742_00.jpg",
-  "contact_image": "/img/S__20512800.jpg",
-  "portfolio_animal": "/img/S__20553739_0.jpg",
-  "portfolio_people": "/img/S__20553748_0.jpg",
-  "portfolio_landscape": "/img/19_20250426BNE airpoort.jpg",
-  "portfolio_drone": "/img/S__20512800.jpg",
+  "hero_image": "/img/0d4a1693.jpg",
+  "about_image": "/img/s__20553742_00.jpg",
+  "contact_image": "/img/s__20512800.jpg",
   "instagram_url": "https://www.instagram.com/shunki_the_hatboy/",
-  "youtube_url": "https://www.youtube.com/@thehatboyau"
+  "youtube_url": "https://www.youtube.com/@thehatboyau",
+  "portfolio_animal": "/img/s__20553739_0.jpg",
+  "portfolio_people": "/img/s__20553748_0.jpg",
+  "portfolio_landscape": "/img/01_20260706bne-airpoort.jpg",
+  "portfolio_drone": "/img/s__20512800.jpg"
 }
