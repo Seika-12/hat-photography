@@ -61,10 +61,6 @@ collections:
             name: "service_3_description"
             widget: "text"
             required: false
-          - label: "Hero Background Photo / メイン背景"
-            name: "hero_image"
-            widget: "image"
-            required: false
           - label: "About Photo / 自己紹介写真"
             name: "about_image"
             widget: "image"
