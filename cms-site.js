@@ -4,6 +4,10 @@
   const page = window.location.pathname.split('/').pop() || 'index.html';
   const isJP = document.documentElement.lang === 'ja' || page.endsWith('-jp.html');
   const galleryNames = {
+    'animal': 'animal',
+    'people': 'people',
+    'landscape': 'landscape',
+    'drone': 'drone',
     'animal_photography': 'animal',
     'people_events': 'people',
     'landscape_photography': 'landscape',
