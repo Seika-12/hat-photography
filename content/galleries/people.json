@@ -4,33 +4,14 @@
   "description_en": "Capturing genuine emotions, special moments, and unforgettable stories.",
   "description_jp": "誕生日や記念日、特別なイベント。 大切な思い出を一枚一枚に残します。",
   "images": [
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-26-custom-.png",
-      "alt": "People & Events 1"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-6-custom-.png",
-      "alt": "People & Events 2"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-27-custom-.png",
-      "alt": "People & Events 3"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-16-custom-.png",
-      "alt": "People & Events 4"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-2-custom-.png",
-      "alt": "People & Events 5"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-12-custom-.png",
-      "alt": "People & Events 6"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-15-custom-.png",
-      "alt": "People & Events 7"
-    }
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (27) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (6) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (2) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (11) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (12) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (15) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (16) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (26) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (19) (Custom).png"}
   ]
 }

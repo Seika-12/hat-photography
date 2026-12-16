@@ -4,20 +4,10 @@
   "description_en": "Capturing the beauty and personality of animals through my lens.",
   "description_jp": "空から見える景色や、自然が織りなす美しい風景を写真に収めます。",
   "images": [
-    {
-      "image": "/img/名称未設定-1567-x-1045-px-custom-.png"
-    },
-    {
-      "image": "/img/名称未設定-1567-x-1045-px-1-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-18-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-5-.png"
-    },
-    {
-      "image": "/img/hat-photography-1477-x-1108-px-.png"
-    }
+    {"image": "/img/名称未設定 (1567 x 1045 px) (Custom).png"},
+    {"image": "/img/名称未設定 (1567 x 1045 px) (1) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (18) (Custom).png"},
+    {"image": "/img/Hat Photography (5) (Custom).png"},
+    {"image": "/img/Hat Photography (1477 x 1108 px) (Custom).png"}
   ]
 }

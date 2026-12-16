@@ -4,37 +4,17 @@
   "description_en": "Capturing the beauty of nature and breathtaking landscapes through my lens.",
   "description_jp": "レンズを通して、自然の美しさや息をのむような風景を写真に収めます。",
   "images": [
-    {
-      "image": "/img/hat-photography-2-custom-.png",
-      "alt": "Landscape Photography 11"
-    },
-    {
-      "image": "/img/hat-photography-3-custom-.png",
-      "alt": "Landscape Photography 12"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-3-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-7-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-9-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-17-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-6-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-21-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-1477-x-1108-px-5602-x-3735-px-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-20-custom-.png"
-    }
+    {"image": "/img/Hat Photography (2) (Custom).png"},
+    {"image": "/img/Hat Photography (3) (Custom).png"},
+    {"image": "/img/Hat Photography (6) (Custom).png"},
+    {"image": "/img/Hat Photography (1477 x 1108 px) (5602 x 3735 px) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (3) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (7) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (9) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (17) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (20) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (21) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (24) (Custom).png"},
+    {"image": "/img/Hat Photography (Custom).png"}
   ]
 }

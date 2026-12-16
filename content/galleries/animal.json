@@ -4,32 +4,15 @@
   "description_en": "Capturing the beauty and unique personalities of animalsthrough my lens.",
   "description_jp": "ペットから野生動物まで、動物たちの自然な姿や魅力を写真に残します。",
   "images": [
-    {
-      "image": "/img/hat-photography-1-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-5-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-8-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-10-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-13-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-22-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-5602-x-3735-px-23-custom-.png"
-    },
-    {
-      "image": "/img/hat-photography-4000-x-6000-px-custom-.png"
-    },
-    {
-      "image": "/img/名称未設定-1567-x-1045-px-2-custom-.png"
-    }
+    {"image": "/img/Hat Photography (1) (Custom).png"},
+    {"image": "/img/Hat Photography (4) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (5) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (8) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (10) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (14) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (22) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (5602 x 3735 px) (23) (Custom).png"},
+    {"image": "/img/Hat Photography (4000 x 6000 px) (Custom).png"},
+    {"image": "img/名称未設定 (1567 x 1045 px) (2) (Custom).png"}
   ]
 }
