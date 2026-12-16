@@ -1,0 +1,8 @@
+[33mcommit a835515dcd2800f6ba66e8a30eff876aa0700f4c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Seika-12 <star12_rift@outlook.com>
+Date:   Wed Dec 16 18:41:20 2026 +1000
+
+    Update website
+
+ admin/config.yml | 4 [31m----[m
+ 1 file changed, 4 deletions(-)

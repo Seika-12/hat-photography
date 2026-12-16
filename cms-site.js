@@ -47,6 +47,7 @@
     text('#about p:nth-of-type(1)', copy.about_text);
     text('#about p:nth-of-type(2)', copy.about_second_text);
     image('#about img', english.about_image);
+    background('.hero', english.hero_image, 'linear-gradient(to right, rgba(0,0,0,0.6), transparent)');
     background('.contact', english.contact_image, 'linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45))');
 
     // Bootstrap portfolio cards live in separate columns, so select in DOM order.
