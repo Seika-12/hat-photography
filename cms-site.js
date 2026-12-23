@@ -2,7 +2,8 @@
 (() => {
   'use strict';
   const page = window.location.pathname
-    .replace(/\/animal_photography-jp\/?$/i, '/animal_photography-jp.html')
+    .replace(/\/$/, '')
+    .replace(/-jp$/i, '-jp.html')
     .split('/').pop() || 'index.html';
   const isJP = document.documentElement.lang === 'ja' || page.endsWith('-jp.html');
   const galleryNames = {
