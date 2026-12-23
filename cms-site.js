@@ -1,7 +1,9 @@
 /* HAT Photography CMS bridge: loads JSON data, keeps the original Bootstrap layout. */
 (() => {
   'use strict';
-  const page = window.location.pathname.split('/').pop() || 'index.html';
+  const page = window.location.pathname
+    .replace(/\/animal_photography-jp\/?$/i, '/animal_photography-jp.html')
+    .split('/').pop() || 'index.html';
   const isJP = document.documentElement.lang === 'ja' || page.endsWith('-jp.html');
   const galleryNames = {
     'animal': 'animal',
